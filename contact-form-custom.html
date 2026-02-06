@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Boniface Mwenda</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/custom-form.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="custom-form-wrapper">
+        <div class="form-container">
+            <!-- Left Side: Visual/Mascot -->
+            <div class="form-visual">
+                <div class="visual-content">
+                    <h2>CONTACT US</h2>
+                    <p>Reach Out Now and get our Premium Services at an affordable price</p>
+                    <div class="mascot-container">
+                        <!-- Lottie Animation -->
+                        <script
+                            src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+                        <lottie-player src="https://assets9.lottiefiles.com/packages/lf20_3ntisyac.json"
+                            background="transparent" speed="1" style="width: 300px; height: 300px;" loop
+                            autoplay></lottie-player>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: The Form -->
+            <div class="form-content">
+                <form id="premium-contact-form">
+                    <div class="input-group">
+                        <label for="fullName">Full Name</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-user input-icon"></i>
+                            <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-phone input-icon"></i>
+                            <input type="tel" id="phoneNumber" placeholder="Enter your phone number" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope input-icon"></i>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message">Message</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-comment-alt input-icon icon-top"></i>
+                            <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Submit</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/custom-form.js"></script>
+</body>
+
+</html>

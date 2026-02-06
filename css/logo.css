@@ -1,0 +1,55 @@
+/* Logo with Image */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.logo:hover .logo-img {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+}
+
+.logo span {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Dark Mode Logo */
+body.dark-mode .logo-img {
+    border-color: #00d4ff;
+}
+
+body.dark-mode .logo:hover .logo-img {
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+}
+
+body.dark-mode .logo span {
+    background: linear-gradient(135deg, #00d4ff, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Mobile Logo */
+@media (max-width: 480px) {
+    .logo-img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .logo span {
+        font-size: 1.3rem;
+    }
+}

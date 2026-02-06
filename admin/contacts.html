@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Contacts</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/darkmode.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <h2>Admin Panel</h2>
+            <nav>
+                <a href="dashboard.html">📊 Dashboard</a>
+                <a href="contacts.html" class="active">📧 Contacts</a>
+                <a href="settings.html">⚙️ Settings</a>
+                <a href="../index.html" class="exit-btn">🚪 Exit to Site</a>
+            </nav>
+        </aside>
+        <main class="admin-content">
+            <div class="admin-header">
+                <h1>Contact Messages</h1>
+                <div class="admin-actions">
+                    <button id="exportCSV" class="btn-export">📥 Export CSV</button>
+                    <button id="exportJSON" class="btn-export">📥 Export JSON</button>
+                    <button id="clearAll" class="btn-danger">🗑️ Clear All</button>
+                </div>
+            </div>
+
+            <div class="admin-card">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="🔍 Search contacts..." />
+                </div>
+
+                <div class="table-container">
+                    <table id="contactsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Date & Time</th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Message</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="contactsBody">
+                            <!-- Contacts will be loaded here -->
+                        </tbody>
+                    </table>
+                    <div id="emptyState" class="empty-state" style="display: none;">
+                        <p>📭 No contacts yet. Messages from the contact form will appear here.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/contact-storage.js"></script>
+    <script src="../js/admin-contacts.js"></script>
+</body>
+
+</html>

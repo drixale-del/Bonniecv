@@ -1,0 +1,33 @@
+/* Additional styles for detailed skill descriptions */
+.card-intro {
+    color: rgba(224, 230, 255, 0.7);
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.skill-desc {
+    color: rgba(224, 230, 255, 0.65);
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+    margin-top: 0.5rem;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.skill-note {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: rgba(0, 212, 255, 0.1);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: rgba(224, 230, 255, 0.8);
+    line-height: 1.6;
+}
+
+.skill-card ul li strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}

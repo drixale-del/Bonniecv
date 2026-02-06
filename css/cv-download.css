@@ -1,0 +1,156 @@
+/* CV Download Section Styles */
+#cv-download {
+    padding: 4rem 2rem;
+    background: var(--bg-gradient);
+}
+
+.cv-download-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cv-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 3rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.cv-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 123, 255, 0.3);
+}
+
+.cv-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.cv-card p {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.cv-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 2.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+.cv-download-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 123, 255, 0.6);
+}
+
+.cv-download-btn svg {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.cv-highlights {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: var(--shadow);
+}
+
+.cv-highlights h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.cv-highlights ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cv-highlights ul li {
+    padding: 0.75rem 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid var(--glass-border);
+    transition: all 0.3s ease;
+}
+
+.cv-highlights ul li:last-child {
+    border-bottom: none;
+}
+
+.cv-highlights ul li:hover {
+    padding-left: 1rem;
+    color: var(--primary-color);
+}
+
+/* Light Mode CV Section */
+body:not(.dark-mode) .cv-download-btn {
+    background: linear-gradient(135deg, #007bff, #28a745);
+}
+
+/* Dark Mode CV Section */
+body.dark-mode .cv-download-btn {
+    background: linear-gradient(135deg, #00d4ff, #ff00ff);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .cv-download-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .cv-card,
+    .cv-highlights {
+        padding: 2rem;
+    }
+
+    .cv-icon {
+        font-size: 3rem;
+    }
+
+    .cv-card h3,
+    .cv-highlights h3 {
+        font-size: 1.5rem;
+    }
+
+    .cv-download-btn {
+        padding: 0.9rem 2rem;
+        font-size: 1rem;
+    }
+}

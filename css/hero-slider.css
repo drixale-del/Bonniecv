@@ -1,0 +1,189 @@
+/* Hero Section & Slider Styles */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0f172a;
+    /* Dark Navy Background */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    /* Space for Navbar */
+}
+
+.hero-content-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 2rem;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Slider Container */
+.hero-text-slider {
+    width: 100%;
+    height: 600px;
+    /* Increased height for full visual accommodation */
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    pointer-events: none;
+    display: flex;
+    /* Flex to center content */
+    align-items: center;
+}
+
+.slide.active {
+    opacity: 1;
+    pointer-events: all;
+    z-index: 2;
+}
+
+/* Slide Flex Layout */
+.slide-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.slide-flex.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+/* Text Content */
+.slide-text {
+    flex: 1;
+    max-width: 50%;
+    padding: 2rem;
+}
+
+.slide-text h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    background: linear-gradient(to right, #ffffff, #00d4ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.8s ease-out;
+}
+
+.slide.active .slide-text h1 {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.slide-text p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #94a3b8;
+    max-width: 90%;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.8s ease-out 0.2s;
+    /* Delay */
+}
+
+.slide.active .slide-text p {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Visual Content (Lottie) */
+.slide-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.8s ease-out 0.1s;
+}
+
+.slide.active .slide-visual {
+    opacity: 1;
+    transform: scale(1);
+}
+
+lottie-player {
+    max-width: 100%;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.2));
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 992px) {
+    .hero-text-slider {
+        height: auto;
+        min-height: 80vh;
+        /* Better min-height for mobile */
+    }
+
+    .slide {
+        position: relative;
+        /* Stack normally in flow if JS handles hiding, but absolute is key for fade. JS only toggles active class.
+                             For mobile, absolute is fine if container has height. */
+        opacity: 0;
+        display: none;
+        /* Hide inactive slides to prevent stacking height issues if position:relative wasn't enough */
+        transform: none;
+        top: auto;
+    }
+
+    .slide.active {
+        display: block;
+        opacity: 1;
+        position: relative;
+    }
+
+    /* Stack Everything on Mobile vertically */
+    .slide-flex,
+    .slide-flex.reverse-layout {
+        flex-direction: column-reverse;
+        /* Visual on Top? Usually safer to have Visual Top, Intro Bottom, or V-V. 
+                                           Let's keep Text Top (Column) or Visual Top (Column-Reverse) logic.
+                                           Actually, Text first is better for SEO/Accessibility, Visual below or above. 
+                                           Visual Top looks cool. */
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .slide-text {
+        max-width: 100%;
+        padding: 1rem;
+    }
+
+    .slide-visual {
+        height: 300px;
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .slide-text h1 {
+        font-size: 2.5rem;
+        transform: translateY(-20px);
+        /* Vertical animation for mobile */
+    }
+
+    .slide.active .slide-text h1 {
+        transform: translateY(0);
+    }
+}

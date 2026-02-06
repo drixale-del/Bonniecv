@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Settings</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/darkmode.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <h2>Admin Panel</h2>
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="contacts.html">Contacts</a>
+                <a href="settings.html" class="active"> Settings</a>
+                <a href="../index.html" class="exit-btn">🚪</a>
+            </nav>
+        </aside>
+        <main class="admin-content">
+            <h1>Settings</h1>
+
+            <div class="admin-card">
+                <h3> Security Settings</h3>
+                <form id="passwordForm">
+                    <div class="form-group">
+                        <label for="currentPassword">Current Password</label>
+                        <input type="password" id="currentPassword" placeholder="Enter current password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="newPassword">New Password</label>
+                        <input type="password" id="newPassword" placeholder="Enter new password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm New Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm new password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Update Password</button>
+                </form>
+            </div>
+
+            <div class="admin-card">
+                <h3> Site Settings</h3>
+                <form id="siteForm">
+                    <div class="form-group">
+                        <label for="siteTitle">Site Title</label>
+                        <input type="text" id="siteTitle" value="Boniface Mwenda Portfolio">
+                    </div>
+                    <div class="form-group">
+                        <label for="adminEmail">Admin Email</label>
+                        <input type="email" id="adminEmail" placeholder="admin@example.com">
+                    </div>
+                    <button type="submit" class="btn-primary">Save Settings</button>
+                </form>
+            </div>
+
+            <div class="admin-card">
+                <h3> Theme Settings</h3>
+                <div class="theme-selector">
+                    <label>
+                        <input type="radio" name="theme" value="light"> Light Mode
+                    </label>
+                    <label>
+                        <input type="radio" name="theme" value="dark" checked> Dark Mode
+                    </label>
+                </div>
+            </div>
+
+            <div class="admin-card">
+                <h3> Data Management</h3>
+                <div class="data-actions">
+                    <button id="exportAllData" class="btn-export"> Export All Data</button>
+                    <button id="clearAllData" class="btn-danger"> Clear All Data</button>
+                </div>
+                <p class="warning-text"> Clearing all data will permanently delete all contacts. This cannot be
+                    undone!</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/contact-storage.js"></script>
+    <script src="../js/admin-settings.js"></script>
+</body>
+
+</html>

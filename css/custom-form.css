@@ -1,0 +1,340 @@
+/* Custom Form Styles */
+:root {
+    --form-bg: #0f172a;
+    /* Dark Blue/Navy Background */
+    --input-bg: rgba(255, 255, 255, 0.05);
+    --input-border: rgba(255, 255, 255, 0.1);
+    --primary-accent: #00d4ff;
+    /* Cyan/Teal from user screenshot */
+    --text-light: #ffffff;
+    --text-muted: #94a3b8;
+}
+
+/* Body styles removed for integration */
+
+.custom-form-wrapper {
+    width: 100%;
+    max-width: 900px;
+    margin: 2rem auto;
+    perspective: 1000px;
+}
+
+.form-container {
+    display: flex;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    min-height: 600px;
+    animation: containerFadeIn 0.8s ease-out;
+}
+
+@keyframes containerFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) rotateX(5deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+    }
+}
+
+/* Left Side Visual */
+.form-visual {
+    flex: 1;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(111, 66, 193, 0.1));
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.visual-content h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #00d4ff, #007bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: slideInLeft 0.6s ease-out 0.2s backwards;
+}
+
+.visual-content p {
+    color: #ffd700;
+    /* Gold color from screenshot */
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+    animation: slideInLeft 0.6s ease-out 0.4s backwards;
+}
+
+.mascot-container {
+    position: relative;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.6s backwards;
+}
+
+/* Lottie player handles its own animation, so we remove the floating-mascot animation class or keep it empty/utility */
+lottie-player {
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px) scale(1);
+    }
+
+    50% {
+        transform: translateY(-20px) scale(1.02);
+    }
+
+    100% {
+        transform: translateY(0px) scale(1);
+    }
+}
+
+/* Right Side Form */
+.form-content {
+    flex: 1.2;
+    padding: 3rem;
+    background: rgba(30, 41, 59, 0.4);
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.input-group:nth-child(1) {
+    animation-delay: 0.6s;
+}
+
+.input-group:nth-child(2) {
+    animation-delay: 0.7s;
+}
+
+.input-group:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+.input-group:nth-child(4) {
+    animation-delay: 0.9s;
+}
+
+.input-group label {
+    display: block;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    color: var(--text-muted);
+    transition: color 0.3s;
+}
+
+.input-icon.icon-top {
+    top: 1rem;
+}
+
+.form-content input,
+.form-content textarea {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 12px;
+    padding: 1rem 1rem 1rem 3rem;
+    /* Space for icon */
+    color: var(--text-light);
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.form-content input:focus,
+.form-content textarea:focus {
+    outline: none;
+    border-color: var(--primary-accent);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 0 4px rgba(0, 212, 255, 0.1);
+}
+
+.form-content input:focus+label,
+.form-content textarea:focus+label {
+    color: var(--primary-accent);
+}
+
+.input-wrapper:focus-within .input-icon {
+    color: var(--primary-accent);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #00d4ff, #007bff);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    transition: all 0.3s;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease-out 1s forwards;
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.submit-btn:hover::before {
+    left: 100%;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.4);
+}
+
+/* Animations */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .form-container {
+        flex-direction: column;
+    }
+
+    .form-visual {
+        padding: 2rem;
+        min-height: 250px;
+    }
+
+    .mascot-container {
+        height: 150px;
+    }
+
+    .form-content {
+        padding: 2rem;
+    }
+}
+
+/* Success State (Inline Replacement) */
+.success-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 0;
+    animation: successFadeIn 0.6s ease forwards;
+}
+
+@keyframes successFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.success-animation-container {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    filter: drop-shadow(0 15px 30px rgba(0, 212, 255, 0.2));
+}
+
+.success-state h2 {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #00d4ff, #007bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.success-state p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.hidden {
+    display: none !important;
+}

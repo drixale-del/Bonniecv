@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boniface Mwenda Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/images/photo 1.png">
+    <link rel="apple-touch-icon" href="assets/images/photo 1.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/logo.css">
+    <link rel="stylesheet" href="css/hero-slider.css">
+    <link rel="stylesheet" href="css/hero-button.css">
+    <link rel="stylesheet" href="css/lightmode.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/skill-details.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/skills-tabs.css">
+    <link rel="stylesheet" href="css/contact-form.css">
+    <link rel="stylesheet" href="css/social-icons.css">
+    <link rel="stylesheet" href="css/bio-section.css">
+    <link rel="stylesheet" href="css/chatbot-send.css">
+    <link rel="stylesheet" href="css/cv-download.css">
+    <link rel="stylesheet" href="css/custom-form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.11/dist/dotlottie-wc.js" type="module"></script>
+</head>
+
+<body id="home">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <img src="assets/images/photo 1.png" alt="Boniface Mwenda" class="logo-img">
+            <span>Boniface Mwenda</span>
+        </a>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section id="hero-slider" class="hero-section">
+        <div class="hero-content-wrapper">
+            <div class="hero-text-slider">
+
+                <!-- Slide 1: Welcome (Robot - Text Left, Visual Right) -->
+                <div class="slide active">
+                    <div class="slide-flex">
+                        <div class="slide-text">
+                            <h1>Welcome</h1>
+                            <p>This is my portfolio website. Feel free to browse around to learn more about my
+                                work.<br>Try asking
+                                the chatbot to "open the admin dashboard"!</p>
+                            <a href="#contact" class="hero-btn">Reach Out</a>
+                        </div>
+                        <div class="slide-visual">
+                            <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_w51pcehl.json"
+                                background="transparent" speed="1" style="width: 100%; height: 100%;" loop
+                                autoplay></lottie-player>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Creative Developer (Astronaut - Visual Left, Text Right) -->
+                <div class="slide">
+                    <div class="slide-flex reverse-layout">
+                        <div class="slide-text">
+                            <h1>Creative Developer</h1>
+                            <p>Crafting digital experiences with code and creativity.</p>
+                            <a href="#contact" class="hero-btn">Reach Out</a>
+                        </div>
+                        <div class="slide-visual">
+                            <dotlottie-wc
+                                src="https://lottie.host/8435e955-b832-4e8d-bf98-3c16589333f8/bRljAxHo74.lottie"
+                                background="transparent" speed="1" style="width: 100%; height: 100%;" loop
+                                autoplay></dotlottie-wc>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Innovative Solutions (Tech Character - Text Left, Visual Right) -->
+                <div class="slide">
+                    <div class="slide-flex">
+                        <div class="slide-text">
+                            <h1>Innovative Solutions</h1>
+                            <p>Building tomorrow's technology today.</p>
+                            <a href="#contact" class="hero-btn">Reach Out</a>
+                        </div>
+                        <div class="slide-visual">
+                            <dotlottie-wc
+                                src="https://lottie.host/9f97f434-f60d-45fc-a774-68c4e6fab62b/dpZLag24Q7.lottie"
+                                background="transparent" speed="1" style="width: 100%; height: 100%;" loop
+                                autoplay></dotlottie-wc>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <main>
+            <h1>About Me</h1>
+
+            <!-- Bio Section with Images -->
+            <div class="bio-section">
+                <div class="bio-images">
+                    <img src="assets/images/photo 1.png" alt="Profile Photo 1" class="bio-img">
+                    <img src="assets/images/photo2.png" alt="Profile Photo 2" class="bio-img">
+                </div>
+                <div class="bio-content">
+                    <h2>Hello, I'm a Passionate Web Developer!</h2>
+                    <p>Welcome to my portfolio! I'm a creative and dedicated web developer with a passion for building
+                        beautiful, functional, and user-friendly websites. With expertise in HTML, CSS, and JavaScript,
+                        I transform ideas into stunning digital experiences.</p>
+
+                    <p>My journey in web development started with curiosity and has evolved into a deep commitment to
+                        creating modern, responsive websites that not only look great but also provide exceptional user
+                        experiences. I believe in clean code, intuitive design, and continuous learning.</p>
+
+                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source
+                        projects, and staying up-to-date with the latest web development trends. I'm always excited to
+                        take on new challenges and collaborate on innovative projects.</p>
+
+                    <div class="bio-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-layer-group highlight-icon"></i>
+                            <h3>Full-Stack Mastery</h3>
+                            <p>Architecting robust applications with modern technology stacks.</p>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-wand-magic-sparkles highlight-icon"></i>
+                            <h3>Modern UI/UX</h3>
+                            <p>Crafting intuitive, pixel-perfect interfaces that engage users.</p>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-cloud-arrow-up highlight-icon"></i>
+                            <h3>Scalable Solutions</h3>
+                            <p>Building high-performance systems ready for growth.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 id="skills" style="margin-top: 3rem; margin-bottom: 0.5rem;">My Skills & Expertise</h2>
+
+            <!-- Skills Navigation Tabs -->
+            <div class="skills-tabs">
+                <button class="tab-btn active" data-tab="core"> Core Skills</button>
+                <button class="tab-btn" data-tab="projects"> Projects</button>
+                <button class="tab-btn" data-tab="uiux"> UI/UX</button>
+                <button class="tab-btn" data-tab="tools"> Tools</button>
+                <button class="tab-btn" data-tab="security"> Security</button>
+            </div>
+
+            <!-- Skills Content Panels -->
+            <div class="skills-content">
+                <!-- Core Skills Panel -->
+                <div class="tab-panel active" id="core">
+                    <div class="skill-card">
+                        <h3>Core Skills (Non-Negotiable)</h3>
+                        <p class="card-intro">These are the backbone of web development. If these are missing,
+                            recruiters start squinting </p>
+
+                        <div class="skill-categories-grid">
+                            <div class="skill-category">
+                                <h4>HTML - The Skeleton</h4>
+                                <p class="skill-desc">HTML is the foundation of every website. Weak skeleton = ugly
+                                    posture
+                                </p>
+                                <ul>
+                                    <li><strong>Semantic HTML:</strong> Using proper tags like &lt;header&gt;,
+                                        &lt;nav&gt;,
+                                        &lt;article&gt; for better SEO and accessibility</li>
+                                    <li><strong>Page Structure:</strong> Creating logical, well-organized layouts that
+                                        make
+                                        sense to both users and search engines</li>
+                                    <li><strong>Forms & Inputs:</strong> Building interactive forms with validation,
+                                        proper
+                                        input types, and user-friendly error handling</li>
+                                    <li><strong>Accessibility:</strong> ARIA labels, alt text, keyboard navigation -
+                                        making
+                                        sites usable for everyone, including people with disabilities</li>
+                                </ul>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>CSS - The Style Master</h4>
+                                <p class="skill-desc">Good CSS = instant respect. We make websites beautiful AND
+                                    functional
+                                </p>
+                                <ul>
+                                    <li><strong>Flexbox & Grid:</strong> Modern layout systems for creating complex,
+                                        responsive designs without hacks</li>
+                                    <li><strong>Responsive Design:</strong> Websites that look perfect on phones,
+                                        tablets,
+                                        desktops, and everything in between</li>
+                                    <li><strong>Animations & Transitions:</strong> Smooth hover effects, fade-ins, and
+                                        micro-interactions that delight users</li>
+                                    <li><strong>Light/Dark Mode:</strong> Theme switching with CSS variables,
+                                        localStorage
+                                        persistence, and system preference detection</li>
+                                    <li><strong>Mobile-First:</strong> Designing for small screens first, then scaling
+                                        up -
+                                        the modern standard</li>
+                                    <li><strong>Glassmorphism:</strong> Frosted glass effects, backdrop blur, and modern
+                                        UI
+                                        trends</li>
+                                </ul>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>JavaScript - Making Things Think</h4>
+                                <p class="skill-desc">If you can make buttons think, you're already dangerous </p>
+                                <ul>
+                                    <li><strong>DOM Manipulation:</strong> Dynamically updating page content, creating
+                                        elements, and modifying the page without refreshing</li>
+                                    <li><strong>Event Handling:</strong> Responding to clicks, scrolls, keyboard input,
+                                        form
+                                        submissions, and custom events</li>
+                                    <li><strong>Functions & Logic:</strong> Writing clean, reusable code with proper
+                                        structure and organization</li>
+                                    <li><strong>Conditionals & Loops:</strong> Making decisions (if/else) and repeating
+                                        tasks (for/while) efficiently</li>
+                                    <li><strong>LocalStorage:</strong> Saving user preferences, form data, and settings
+                                        in
+                                        the browser for persistence</li>
+                                    <li><strong>Authentication Logic:</strong> Frontend password checking, session
+                                        management, and access control (with awareness of limitations)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="skill-note"> <em>These three skills are non-negotiable. Master them, and you're
+                                already ahead of 80% of beginners.</em></p>
+                    </div>
+                </div>
+
+                <!-- Project-Based Skills Panel -->
+                <div class="tab-panel" id="projects">
+                    <div class="skill-card">
+                        <h3>Project-Based Skills</h3>
+                        <p class="card-intro">These prove we actually build things, not just watch tutorials. Recruiters
+                            love this because it answers: "Can this person finish something?"</p>
+                        <div class="skill-categories-grid">
+                            <div class="skill-category">
+                                <h4>Portfolio Development</h4>
+                                <p class="skill-desc">Creating professional, responsive portfolio websites from scratch
+                                    with modern design and smooth interactions</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Admin Dashboards</h4>
+                                <p class="skill-desc">Building protected admin areas with authentication, data
+                                    management, and user-friendly interfaces</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Chatbot Implementation</h4>
+                                <p class="skill-desc">Interactive chat widgets with state management, command parsing,
+                                    and conversational logic</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Theme Switching</h4>
+                                <p class="skill-desc">Light/Dark/System mode with smooth transitions, CSS variables, and
+                                    localStorage persistence</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Form Handling</h4>
+                                <p class="skill-desc">Contact forms with client-side validation, error messages, success
+                                    feedback, and data sanitization</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>UI Interactions</h4>
+                                <p class="skill-desc">Image sliders, modals, dropdowns, tooltips, and other dynamic
+                                    components that enhance UX</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Component Architecture</h4>
+                                <p class="skill-desc">Breaking down pages into reusable components for maintainability
+                                </p>
+                            </div>
+                        </div>
+                        <p class="skill-note"> <em>Every project tells a story. These skills show we can take an idea
+                                from concept to completion.</em></p>
+                    </div>
+                </div>
+
+                <!-- UI/UX Skills Panel -->
+                <div class="tab-panel" id="uiux">
+                    <div class="skill-card">
+                        <h3>UI / UX Skills</h3>
+                        <p class="card-intro">We don't need to be designers - just not clueless. Good UX is quiet
+                            confidence </p>
+                        <div class="skill-categories-grid">
+                            <div class="skill-category">
+                                <h4>Design Principles</h4>
+                                <p class="skill-desc">Understanding color theory, typography, spacing, visual hierarchy,
+                                    and contrast for professional-looking interfaces</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>User-Friendly Navigation</h4>
+                                <p class="skill-desc">Intuitive menus, clear call-to-actions, logical page flow, and
+                                    breadcrumbs</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Clean Layouts</h4>
+                                <p class="skill-desc">Organized content with proper whitespace, visual balance, and grid
+                                    systems</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Accessibility</h4>
+                                <p class="skill-desc">WCAG compliance, screen reader support, keyboard navigation, focus
+                                    states, and inclusive design</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Mobile Responsiveness</h4>
+                                <p class="skill-desc">Touch-friendly interfaces, proper tap targets, and layouts that
+                                    adapt to any screen size</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Modern Effects</h4>
+                                <p class="skill-desc">Glassmorphism, gradients, shadows, and contemporary design trends
+                                    that make sites feel premium</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>User Feedback</h4>
+                                <p class="skill-desc">Loading states, success messages, error handling, and visual
+                                    feedback for every interaction</p>
+                            </div>
+                        </div>
+                        <p class="skill-note"> <em>A beautiful UI makes users want to stay. A good UX makes them come
+                                back. Both together? Magic.</em></p>
+                    </div>
+                </div>
+
+                <!-- Tools & Workflow Panel -->
+                <div class="tab-panel" id="tools">
+                    <div class="skill-card">
+                        <h3>Tools & Workflow</h3>
+                        <p class="card-intro">Professional tools that separate learners from builders. These make you
+                            look like you know what you're doing.</p>
+
+                        <div class="skill-categories-grid">
+                            <div class="skill-category">
+                                <h4>Version Control - Your Memory</h4>
+                                <p class="skill-desc">No Git = No memory. Track every change, collaborate with teams,
+                                    never
+                                    lose work </p>
+                                <ul>
+                                    <li><strong>Git Fundamentals:</strong> Commits, branches, merges, conflict
+                                        resolution,
+                                        and understanding the Git workflow</li>
+                                    <li><strong>GitHub:</strong> Remote repositories, pull requests, code reviews, and
+                                        collaboration workflows</li>
+                                    <li><strong>Repository Management:</strong> Clean commit history, meaningful commit
+                                        messages, proper branching strategies</li>
+                                    <li><strong>Best Practices:</strong> .gitignore files, README documentation,
+                                        semantic
+                                        versioning, and professional repo structure</li>
+                                </ul>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>Deployment - Going Live</h4>
+                                <p class="skill-desc">A live link beats a PDF every time 🔗</p>
+                                <ul>
+                                    <li><strong>Static Hosting:</strong> Deploying to Netlify, Vercel, GitHub Pages with
+                                        automatic builds</li>
+                                    <li><strong>Domain Setup:</strong> Custom domains, DNS configuration, SSL
+                                        certificates
+                                        for HTTPS</li>
+                                    <li><strong>CI/CD Basics:</strong> Automatic deployments on git push, build
+                                        pipelines,
+                                        and deployment previews</li>
+                                    <li><strong>Performance:</strong> Optimization, caching strategies, image
+                                        compression,
+                                        and fast load times</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="skill-note"> <em>Knowing how to deploy is what turns a project into a portfolio
+                                piece. Live demos speak louder than code.</em></p>
+                    </div>
+                </div>
+
+                <!-- Security Awareness Panel -->
+                <div class="tab-panel" id="security">
+                    <div class="skill-card">
+                        <h3>Security Awareness</h3>
+                        <p class="card-intro">We're honest about frontend security - it has limits, but we know them.
+                            Honesty > fake expertise.</p>
+                        <div class="skill-categories-grid">
+                            <div class="skill-category">
+                                <h4>Frontend Auth Concepts</h4>
+                                <p class="skill-desc">Understanding tokens, sessions, JWTs, and how authentication flows
+                                    work (even if backend handles it)</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Password Handling</h4>
+                                <p class="skill-desc">Never storing passwords in plain text, using proper validation,
+                                    and understanding hashing (backend responsibility)</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Security Limitations</h4>
+                                <p class="skill-desc">Knowing that frontend-only security is NOT real security -
+                                    anything in the browser can be manipulated</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Input Validation</h4>
+                                <p class="skill-desc">Sanitizing user input to prevent XSS attacks, SQL injection
+                                    attempts, and malicious code</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>HTTPS Awareness</h4>
+                                <p class="skill-desc">Understanding why secure connections matter and how to enforce
+                                    them</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Best Practices</h4>
+                                <p class="skill-desc">Environment variables for API keys, not exposing sensitive data,
+                                    secure coding habits</p>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Common Vulnerabilities</h4>
+                                <p class="skill-desc">Awareness of XSS, CSRF, clickjacking, and how to prevent them on
+                                    the frontend</p>
+                            </div>
+                        </div>
+                        <p class="skill-note"> <em>Real security happens on the backend, but we protect what we can on
+                                the frontend. Being honest about limitations shows maturity.</em></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- CV Download Section -->
+    <section id="cv-download">
+        <main>
+            <h1>Download My CV</h1>
+            <p>Get a copy of my curriculum vitae to learn more about my experience and qualifications.</p>
+
+            <div class="cv-download-container">
+                <div class="cv-card">
+                    <div class="cv-icon">📄</div>
+                    <h3>Curriculum Vitae</h3>
+                    <p>Complete professional resume with detailed experience, education, and skills.</p>
+                    <a href="assets/cv/Python Crash Course – Ole Nielsen (en).pdf" download class="cv-download-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download CV (PDF)
+                    </a>
+                </div>
+
+                <div class="cv-highlights">
+                    <h3>What's Inside</h3>
+                    <ul>
+                        <li>Professional Summary</li>
+                        <li>Work Experience</li>
+                        <li>Education & Certifications</li>
+                        <li>Technical Skills</li>
+                        <li>Projects Portfolio</li>
+                        <li>Contact Information</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <main>
+            <div class="custom-form-wrapper">
+                <div class="form-container">
+                    <!-- Left Side: Visual/Mascot -->
+                    <div class="form-visual">
+                        <div class="visual-content">
+                            <h2>CONTACT US</h2>
+                            <p>Reach Out Now and get our Premium Services at an affordable price</p>
+                            <div class="mascot-container">
+                                <!-- Lottie Animation -->
+                                <script
+                                    src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+                                <lottie-player src="https://assets9.lottiefiles.com/packages/lf20_3ntisyac.json"
+                                    background="transparent" speed="1" style="width: 300px; height: 300px;" loop
+                                    autoplay></lottie-player>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: The Form -->
+                    <div class="form-content">
+                        <form id="premium-contact-form">
+                            <div class="input-group">
+                                <label for="fullName">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user input-icon"></i>
+                                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-phone input-icon"></i>
+                                    <input type="tel" id="phoneNumber" placeholder="Enter your phone number" required>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="email">Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope input-icon"></i>
+                                    <input type="email" id="email" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-comment-alt input-icon icon-top"></i>
+                                    <textarea id="message" rows="4" placeholder="How can we help you?"
+                                        required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <span>Submit</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <!-- Success State (Inline) -->
+                        <div id="contact-success-state" class="success-state hidden">
+                            <div class="success-animation-container">
+                                <dotlottie-wc
+                                    src="https://lottie.host/74984270-2212-4ef8-99a2-0035931a0c46/AfdkczyyCO.lottie"
+                                    background="transparent" speed="1" style="width: 300px; height: 300px;" loop
+                                    autoplay></dotlottie-wc>
+                            </div>
+                            <h2>Success!</h2>
+                            <p>Message submitted successfully.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- Chatbot Widget -->
+    <!-- Toggle Button -->
+    <button id="chatbot-toggle" aria-label="Toggle Chat">
+        <img src="assets/icons/logo.png" alt="Chat"
+            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+    </button>
+
+    <!-- Chat Widget (Hidden by default) -->
+    <div id="chatbot-widget" class="hidden">
+        <div class="chatbot-header">
+            <span>Chat with us!</span>
+            <button id="chatbot-close" style="background:none;border:none;color:white;cursor:pointer;">✖</button>
+        </div>
+        <div class="chatbot-body"></div>
+        <div class="chatbot-input-container">
+            <input type="text" id="chatbot-input" placeholder="Type a message..." />
+            <button id="chatbot-send" class="chatbot-send-btn" aria-label="Send message">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Boniface Mwenda Portfolio. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/boniface.mwenda.563756?mibextid=ZbWKwL" target="_blank"
+                aria-label="Facebook" class="social-icon" data-tooltip="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+            </a>
+            <a href="https://www.instagram.com/drixaledripking?igsh=d3Mzc3k2eXFxa2l1" target="_blank"
+                aria-label="Instagram" class="social-icon" data-tooltip="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+            </a>
+            <a href="#tiktok" target="_blank" aria-label="TikTok" class="social-icon" data-tooltip="TikTok">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                </svg>
+            </a>
+            <a href="#linkedin" target="_blank" aria-label="LinkedIn" class="social-icon" data-tooltip="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+            </a>
+            <a href="#github" target="_blank" aria-label="GitHub" class="social-icon" data-tooltip="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script src="js/skills-tabs.js"></script>
+    <script src="js/contact-storage.js"></script>
+    <script src="js/contact-form.js"></script>
+    <script src="js/scroll-spy.js"></script>
+    <script src="js/chatbot-knowledge.js"></script>
+    <script src="js/custom-form.js"></script>
+</body>
+
+</html>
